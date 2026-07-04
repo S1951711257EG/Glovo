@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/customer_profile_layout" android:background="@color/globalBackground" android:fitsSystemWindows="true" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:id="@id/profile_content" android:layout_width="fill_parent" android:layout_height="fill_parent" class="com.glovoapp.profile.presentation.CustomerProfileFragment" />
+    <androidx.appcompat.widget.Toolbar android:id="@id/menu_toolbar" android:background="@color/primitive_white" android:visibility="visible" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:elevation="8.0dip" app:layout_behavior="com.glovoapp.profile.utils.behavior.BottomSheetToolbarBehavior" app:navigationIcon="@null" style="@style/Widget.Glovo.Toolbar.Back" />
+    <androidx.appcompat.widget.Toolbar android:id="@id/sheet_toolbar" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_behavior="com.glovoapp.orders.ongoing.behaviors.OverlayToolbarBehavior" app:navigationIcon="@null" style="@style/Widget.Glovo.Toolbar.Back">
+        <Button android:layout_gravity="end" android:id="@id/button_help" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/profile_contactus_text" style="@style/ButtonPill" />
+    </androidx.appcompat.widget.Toolbar>
+    <fragment android:id="@id/menu_fragment" android:layout_width="fill_parent" android:layout_height="fill_parent" app:behavior_fitToContents="false" app:behavior_peekHeight="@dimen/profile_card_padding_top" app:layout_behavior="@string/bottom_sheet_behavior" class="com.glovoapp.profile.presentation.CustomerMenuFragment" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

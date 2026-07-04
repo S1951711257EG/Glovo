@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/invoice_container" android:paddingTop="18.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="16.0dip" android:paddingEnd="16.0dip">
+        <TextView android:id="@id/invoice_message_text_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/profile_invoice_message" />
+        <TextView android:id="@id/invoice_delete_button" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:id="@id/invoice_country" android:layout_width="fill_parent" android:layout_height="60.0dip">
+                <ImageView android:layout_gravity="center" android:id="@id/invoice_country_image" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_invoice_country" />
+                <androidx.appcompat.widget.AppCompatSpinner android:textSize="@dimen/text_size_default" android:textColor="@android:color/black" android:layout_gravity="center" android:id="@id/invoice_country_spinner" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginStart="16.0dip" />
+            </LinearLayout>
+            <com.glovoapp.account.invoice.GlovoInputImageLayout android:orientation="horizontal" android:id="@id/invoice_name" android:layout_width="fill_parent" android:layout_height="60.0dip" app:image_glovo_input="@drawable/ic_invoice_company" app:line_visible_glovo_input="false" />
+            <com.glovoapp.account.invoice.GlovoInputImageLayout android:orientation="horizontal" android:id="@id/invoice_taxid" android:layout_width="fill_parent" android:layout_height="60.0dip" app:image_glovo_input="@drawable/ic_invoice_cif" app:line_visible_glovo_input="false" />
+            <com.glovoapp.account.invoice.GlovoInputImageLayout android:orientation="horizontal" android:id="@id/invoice_address_1" android:layout_width="fill_parent" android:layout_height="60.0dip" app:image_glovo_input="@drawable/ic_invoice_address" app:line_visible_glovo_input="false" />
+            <com.glovoapp.account.invoice.GlovoInputImageLayout android:orientation="horizontal" android:id="@id/invoice_address_2" android:layout_width="fill_parent" android:layout_height="60.0dip" app:line_visible_glovo_input="false" />
+            <com.glovoapp.account.invoice.GlovoInputImageLayout android:orientation="horizontal" android:id="@id/invoice_postal_code" android:layout_width="fill_parent" android:layout_height="60.0dip" app:line_visible_glovo_input="false" />
+            <com.glovoapp.account.invoice.GlovoInputImageLayout android:orientation="horizontal" android:id="@id/invoice_city" android:layout_width="fill_parent" android:layout_height="60.0dip" app:line_visible_glovo_input="false" />
+            <com.glovoapp.account.invoice.GlovoInputImageLayout android:orientation="horizontal" android:id="@id/invoice_province" android:layout_width="fill_parent" android:layout_height="60.0dip" app:line_visible_glovo_input="false" />
+            <TextView android:gravity="center" android:layout_gravity="center" android:id="@id/invoice_remove_text_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginBottom="20.0dip" android:text="@string/profile_invoice_remove" />
+        </LinearLayout>
+        <Button android:layout_gravity="center_horizontal" android:id="@id/save_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/common_save" android:insetTop="0.0dip" android:insetBottom="0.0dip" app:cornerRadius="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/ButtonLink" />
+    </LinearLayout>
+</ScrollView>

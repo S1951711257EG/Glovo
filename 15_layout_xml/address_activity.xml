@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.fragment.app.FragmentContainerView android:id="@id/map_container" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="com.glovoapp.address.mapcontainer.behaviour.MapContainerBehavior" />
+    <com.google.android.material.floatingactionbutton.FloatingActionButton android:id="@id/back_button" android:focusable="true" android:visibility="visible" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="36.0dip" android:contentDescription="@null" android:layout_marginStart="@dimen/margin_material" android:autoMirrored="true" app:backgroundTint="@android:color/white" app:borderWidth="0.0dip" app:fabCustomSize="32.0dip" app:layout_anchor="@id/map_container" app:layout_anchorGravity="start|top|center" app:layout_dodgeInsetEdges="top" app:rippleColor="@color/secondaryBackground" app:srcCompat="@drawable/ic_close_black" />
+    <LinearLayout android:gravity="end" android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/top_sheet_component" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/address_top_sheet_component_bottom_margin" app:layout_dodgeInsetEdges="bottom">
+        <androidx.compose.ui.platform.ComposeView android:id="@id/locate_me_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:elevation="14.0dip" />
+        <androidx.compose.ui.platform.ComposeView android:id="@id/share_location_banner" android:layout_width="fill_parent" android:layout_height="wrap_content" android:elevation="14.0dip" />
+    </LinearLayout>
+    <include android:id="@id/map_footer" layout="@layout/address_view_map_footer" />
+    <androidx.compose.ui.platform.ComposeView android:layout_gravity="bottom|center" android:id="@id/add_new_address_button_layout" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:elevation="14.0dip" android:outlineProvider="none" />
+    <androidx.compose.ui.platform.ComposeView android:id="@id/location_rationale_dialog" android:layout_width="fill_parent" android:layout_height="fill_parent" android:elevation="16.0dip" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

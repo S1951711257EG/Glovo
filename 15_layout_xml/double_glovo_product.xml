@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.imageview.ShapeableImageView android:id="@id/image" android:background="@android:color/white" android:layout_width="90.0dip" android:layout_height="90.0dip" android:src="@drawable/ic_product_placeholder" android:scaleType="centerCrop" app:shapeAppearanceOverlay="@style/ProductRoundCorners" />
+    <ImageView android:layout_gravity="end|bottom|center" android:id="@id/plus_button" android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginBottom="4.0dip" android:layout_marginEnd="4.0dip" app:srcCompat="@drawable/wall_plus" />
+</FrameLayout>

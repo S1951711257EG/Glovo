@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/text_size_small" android:textColor="@color/primaryText" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="23.0dip" android:text="@string/order_confirmAddress_header" android:fontFamily="@font/glovo_book" />
+    <TextView android:textSize="21.0sp" android:textColor="@color/primaryText" android:gravity="center" android:id="@id/address" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:fontFamily="@font/glovo_medium" />
+    <TextView android:textSize="20.0sp" android:textColor="@color/secondaryText" android:gravity="center" android:id="@id/addressDetails" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:fontFamily="@font/glovo_book" />
+</merge>

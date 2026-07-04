@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="?selectableItemBackground" android:padding="@dimen/faq_padding" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/faq_question_text" style="@style/FAQQuestion" />
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/faq_question_arrow" app:srcCompat="@drawable/ic_arrow_down" style="@style/FAQQuestionIcon" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_rounded_corners_top" android:layout_width="fill_parent" android:layout_height="fill_parent" android:elevation="@dimen/profile_card_elevation" android:outlineProvider="bounds"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.compose.ui.platform.ComposeView android:id="@id/submenu_toolbar" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/profile_card_margin_bottom" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+</LinearLayout>

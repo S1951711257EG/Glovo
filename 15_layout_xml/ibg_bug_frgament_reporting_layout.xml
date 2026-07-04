@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/ib_reporting_container" style="@style/InstabugBaseContainer"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:scrollbarStyle="insideOverlay" android:id="@id/ib_bug_scroll_view" android:scrollbars="vertical" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/instabug_bug_reporting_edit_texts_container" android:paddingBottom="@dimen/ib_dimen_bug_attachments_space_padding" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ai.luciq.bug.view.custom.InstabugEditText android:id="@id/instabug_edit_text_email" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/instabug_str_email_hint" android:singleLine="true" android:inputType="textEmailAddress" app:ib_edit_label="@string/ib_email_label" />
+            <View android:background="?instabug_divider" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+            <ai.luciq.bug.view.custom.InstabugEditText android:id="@id/instabug_edit_text_message" android:layout_width="fill_parent" android:layout_height="wrap_content" android:inputType="textAutoCorrect|textCapSentences|textMultiLine" app:ib_edit_label="@string/ib_description_label" />
+            <View android:background="?instabug_divider" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+            <TextView android:textColor="?bug_report_disclaimer_text_color" android:id="@id/instabug_text_view_disclaimer" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/InstabugEditTextStyle" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/instabug_lyt_attachments_list" android:layout_width="fill_parent" android:layout_height="@dimen/ib_dimen_bug_attachments_row_height" android:layout_marginTop="12.0dip" />
+            <TextView android:textColor="?bug_report_disclaimer_text_color" android:id="@id/instabug_text_view_repro_steps_disclaimer" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/InstabugReproStepsDisclaimerTextStyle" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/instabug_lyt_consent_list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <include layout="@layout/ibg_bug_attachments_action_bar" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

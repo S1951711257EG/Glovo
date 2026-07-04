@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/accent" />
+            <size android:height="@dimen/ongoing_order_chats_button_size" android:width="@dimen/ongoing_order_chats_button_size" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable/chat_ic_help_button" android:top="@dimen/ongoing_order_chats_icon_margin" android:bottom="@dimen/ongoing_order_chats_icon_margin" android:start="@dimen/ongoing_order_chats_icon_margin" android:end="@dimen/ongoing_order_chats_icon_margin" />
+</layer-list>

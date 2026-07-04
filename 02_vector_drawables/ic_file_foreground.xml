@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="96.0dip" android:width="96.0dip" android:autoMirrored="true" android:viewportWidth="96.0" android:viewportHeight="96.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#ff161617" android:pathData="M31.5,49C29.567,49 28,50.567 28,52.5C28,54.433 29.567,56 31.5,56H64.5C66.433,56 68,54.433 68,52.5C68,50.567 66.433,49 64.5,49H31.5Z" />
+    <path android:fillColor="#ff161617" android:pathData="M28,66.5C28,64.567 29.567,63 31.5,63H48.5C50.433,63 52,64.567 52,66.5C52,68.433 50.433,70 48.5,70H31.5C29.567,70 28,68.433 28,66.5Z" />
+    <path android:fillColor="#ff161617" android:pathData="M26.5,9.998C20.701,9.998 16,14.699 16,20.498V75.499C16,81.298 20.701,85.999 26.5,85.999H69.5C75.299,85.999 80,81.298 80,75.499V39.399C80,36.614 78.894,33.943 76.925,31.974L58.025,13.074C56.056,11.105 53.385,9.999 50.601,9.998L26.5,9.998ZM23,20.498C23,18.565 24.567,16.998 26.5,16.998L50,16.999V33C50,36.866 53.134,40 57,40H73V75.499C73,77.432 71.433,78.999 69.5,78.999H26.5C24.567,78.999 23,77.432 23,75.499V20.498ZM68.051,33L57,21.948V33H68.051Z" android:fillType="evenOdd" />
+</vector>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/tracking_ui_stop_marker_ring_layer_id" android:drawable="@drawable/tracking_ui_stop_marker_ring_layer" />
+    <item android:id="@id/tracking_ui_stop_marker_center_layer_id" android:drawable="@drawable/tracking_ui_stop_marker_center_layer" />
+</layer-list>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="abc_alert_dialog_button_bar_height">54.0dip</dimen>
+    <dimen name="generic_popup_max_image_height">180.0dip</dimen>
+    <dimen name="popup_dialog_title_margin">32.0dip</dimen>
+    <dimen name="popup_dialog_title_margin_top">24.0dip</dimen>
+</resources>

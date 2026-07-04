@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/text_size_medium_big" android:textColor="@color/primaryText" android:gravity="center_horizontal" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/customer_cvvalert_title" android:lineSpacingExtra="4.0sp" android:textAllCaps="true" />
+    <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" app:srcCompat="@null" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip">
+        <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/numbersLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <EditText android:layout_gravity="center" android:id="@id/hiddenEdittext" android:layout_width="fill_parent" android:layout_height="68.0dip" android:inputType="number" android:alpha="0.0" android:importantForAutofill="no" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/text_size_default" android:textColor="@color/primaryText" android:gravity="center_horizontal" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="25.0dip" android:text="@string/customer_cvvalert_body" />
+</LinearLayout>

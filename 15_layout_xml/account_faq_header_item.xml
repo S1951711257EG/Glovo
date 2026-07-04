@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" style="@style/FAQHeader_container"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/faq_header_text" style="@style/FAQHeader" />
+    <View android:layout_marginTop="4.0dip" style="@style/divider" />
+</LinearLayout>

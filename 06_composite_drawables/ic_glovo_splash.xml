@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="center" android:height="100.0dip" android:width="100.0dip" android:drawable="@drawable/ic_glovo_splash_foreground" />
+    <item android:height="120.0dip" android:width="120.0dip" android:drawable="@color/transparent" />
+</layer-list>

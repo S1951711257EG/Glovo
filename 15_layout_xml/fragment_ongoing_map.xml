@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Space android:id="@id/topSpace" android:layout_width="fill_parent" android:layout_height="?actionBarSize" android:layout_marginTop="4.0dip" app:layout_constraintTop_toTopOf="parent" />
+    <fragment android:name="com.google.android.gms.maps.SupportMapFragment" android:id="@id/mapFragment" android:layout_width="fill_parent" android:layout_height="fill_parent" android:importantForAccessibility="noHideDescendants" />
+    <androidx.fragment.app.FragmentContainerView android:id="@id/cardFragment" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/spaceM" android:layout_marginStart="@dimen/margin_material" android:layout_marginEnd="@dimen/margin_material" app:layout_constraintTop_toBottomOf="@id/topSpace" />
+</androidx.constraintlayout.widget.ConstraintLayout>

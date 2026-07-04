@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="80.0dip" android:width="80.0dip" android:viewportWidth="80.0" android:viewportHeight="80.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="#ff9b9b9b" android:pathData="M33,72a7,1 0,1 0,14 0a7,1 0,1 0,-14 0z" android:strokeAlpha="0.8" android:fillAlpha="0.8" />
+    <path android:fillColor="@drawable/$orders_pick_up_marker__0" android:pathData="M37,51H43L41.75,72H38.25L37,51Z" />
+    <path android:fillColor="#ffffc244" android:pathData="M58.976,42.887L58.975,42.887C55.654,47.964 48.788,50.72 41.735,51.453C34.676,52.187 27.927,50.85 24.189,47.024C20.45,43.198 19.428,36.609 20.207,30.223C20.979,23.895 23.476,18.136 28.076,14.368C32.711,10.572 39.521,8.76 45.511,10.387C51.486,12.016 56.802,17.133 59.528,23.622L59.528,23.622C62.263,30.13 62.296,37.815 58.976,42.887Z" android:strokeColor="#ff8b620e" android:strokeWidth="2.0" />
+    <path android:fillColor="#ffffffff" android:pathData="M50.361,37.622L50.361,37.622C48.568,40.363 44.805,41.909 40.828,42.323C36.847,42.737 33.158,41.966 31.158,39.92C29.159,37.874 28.564,34.276 29.003,30.676C29.435,27.135 30.826,23.962 33.343,21.901C35.895,19.81 39.644,18.82 42.917,19.709C46.179,20.598 49.124,23.411 50.64,27.02L50.64,27.02C52.166,30.652 52.155,34.881 50.361,37.622Z" android:strokeColor="#ffe19f17" android:strokeWidth="2.0" />
+</vector>

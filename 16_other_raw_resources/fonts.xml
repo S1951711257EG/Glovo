@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="font" name="glovo_bold">@font/glovo_bold_font</item>
+    <item type="font" name="glovo_book">@font/glovo_book_font</item>
+    <item type="font" name="glovo_medium">@font/glovo_medium_font</item>
+</resources>

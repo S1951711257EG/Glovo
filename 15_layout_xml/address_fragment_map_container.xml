@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.fragment.app.FragmentContainerView android:name="com.glovoapp.address.mapcontainer.map.AddressMapFragment" android:id="@id/map" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <View android:id="@id/map_touch_interceptor" android:layout_width="0.0dip" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="@id/map" app:layout_constraintEnd_toEndOf="@id/map" app:layout_constraintStart_toStartOf="@id/map" app:layout_constraintTop_toTopOf="@id/map" />
+    <RelativeLayout android:id="@id/tool_tip_container" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginStart="19.0dip" android:layout_marginEnd="19.0dip" app:layout_constraintBottom_toTopOf="@id/pin_image" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
+        <androidx.cardview.widget.CardView android:id="@id/tool_tip_wrapper" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_centerHorizontal="true" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip" app:cardBackgroundColor="@android:color/white" app:cardCornerRadius="8.0dip" app:cardElevation="6.0dip">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/tool_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:overScrollMode="never" />
+        </androidx.cardview.widget.CardView>
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/pointer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/address_tooltip_arrow_down" android:scaleType="fitXY" android:layout_below="@id/tool_tip_wrapper" android:layout_centerHorizontal="true" android:contentDescription="@null" android:elevation="6.0dip" />
+    </RelativeLayout>
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/pin_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/address_main_map_pin_height_offset" android:adjustViewBounds="true" android:contentDescription="@null" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/center_guideline" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/center_guideline" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.5" />
+</androidx.constraintlayout.widget.ConstraintLayout>

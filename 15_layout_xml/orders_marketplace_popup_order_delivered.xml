@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.glovoapp.ui.views.PopupSectionView android:id="@id/marketplace_order_order_received" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/marketplace_popup_section_margin" app:popup_section_image="@drawable/orders_ic_motorbike" app:popup_section_text="@string/marketplace_orderplaced_popup_store_received" />
+    <com.glovoapp.ui.views.PopupSectionView android:id="@id/marketplace_order_order_delivery" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/marketplace_popup_section_margin" app:popup_section_image="@drawable/orders_ic_pie_clock" app:popup_section_text="@string/marketplace_orderplaced_popup_estimation" />
+    <com.glovoapp.ui.views.PopupSectionView android:id="@id/marketplace_order_order_support" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/marketplace_popup_section_margin" app:popup_section_image="@drawable/ic_phone" app:popup_section_text="@string/marketplace_info_popup_contact_support" />
+</LinearLayout>

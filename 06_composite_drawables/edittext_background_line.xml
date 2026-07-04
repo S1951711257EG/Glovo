@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset android:drawable="@null" android:insetLeft="@dimen/margin_material" android:insetRight="@dimen/margin_material"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

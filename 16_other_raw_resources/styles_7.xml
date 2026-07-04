@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.SplashScreen" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="isLightTheme">?android:isLightTheme</item>
+    </style>
+    <style name="Base.Theme.SplashScreen.Light" parent="@style/Base.Theme.SplashScreen" />
+    <style name="Theme.Customer" parent="@style/Theme.Base">
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:textViewStyle">@style/FontBody</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_glovo_splash</item>
+        <item name="alertDialogTheme">@style/AlertTheme</item>
+        <item name="buttonStyle">@style/ButtonLink</item>
+        <item name="cardViewStyle">@style/Widget.Glovo.CardView</item>
+        <item name="colorAccent">@color/primitive_green600</item>
+        <item name="colorPrimary">@color/globalBackground</item>
+        <item name="colorPrimaryDark">@color/accent</item>
+        <item name="modalDialogTheme">@style/ModalTheme</item>
+        <item name="popupDialogTheme">@style/PopupTheme</item>
+        <item name="windowActionModeOverlay">true</item>
+    </style>
+    <style name="ThemeOverlay.ProcessOut.BottomSheetDialog" parent="@style/ThemeOverlay.ProcessOut.Base.BottomSheetDialog">
+        <item name="android:windowTranslucentNavigation">false</item>
+    </style>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" android:elevation="5.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginStart="20.0dip" android:layout_marginEnd="20.0dip" style="@style/HeaderBold18" />
+        <TextView android:id="@id/subtitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:maxLines="3" android:layout_marginStart="20.0dip" android:layout_marginEnd="20.0dip" style="@style/PrimaryTextView" />
+        <TextView android:id="@id/countDown" android:background="@drawable/bg_customer_absent_countdown" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:paddingStart="4.0dip" android:paddingEnd="4.0dip" android:layout_marginStart="20.0dip" android:layout_marginEnd="20.0dip" style="@style/GlovoMedium" />
+        <com.glovoapp.orders.ongoing.ui.StepProgressView android:id="@id/stepProgressView" android:layout_width="fill_parent" android:layout_height="4.0dip" android:layout_marginTop="16.0dip" android:layout_marginStart="20.0dip" android:layout_marginEnd="20.0dip" app:stepsAnimDuration="1500" app:stepsBgColor="@color/mediumGlobalBackground" app:stepsFgColor="@color/globalBackground" app:stepsGradientColor="@android:color/transparent" app:stepsMargin="4.0dip" app:stepsRadius="4.0dip" app:stepsStripesColor="@color/alert" app:stepsStripesSecondaryColor="@color/softGlobalBackground" app:stepsStripesWidth="7.0dip" />
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" android:layout_marginStart="20.0dip" android:layout_marginEnd="20.0dip">
+            <TextView android:textColor="@color/accent" android:layout_gravity="start" android:id="@id/customerAbsentFirstAction" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/FontWarning" />
+            <TextView android:textColor="@color/accent" android:layout_gravity="end" android:id="@id/customerAbsentSecondAction" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/FontWarning" />
+        </FrameLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

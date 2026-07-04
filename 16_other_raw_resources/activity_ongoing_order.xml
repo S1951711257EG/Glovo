@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/help_item" android:visible="false" android:title="@string/profile_contactus_text" app:showAsAction="ifRoom" />
+    <item android:icon="@drawable/bg_ongoing_order_chats_in_toolbar" android:id="@id/chats_item" android:background="@drawable/bg_ongoing_order_chats" android:visible="false" android:title="" app:showAsAction="ifRoom" />
+</menu>

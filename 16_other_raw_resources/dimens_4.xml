@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="FontBody">16.0sp</dimen>
+    <dimen name="FontBodyHighlight">16.0sp</dimen>
+    <dimen name="FontButton14Bold">14.0sp</dimen>
+    <dimen name="FontButton16Bold">16.0sp</dimen>
+    <dimen name="FontButton18Bold">18.0sp</dimen>
+    <dimen name="FontButtonSmall">14.0sp</dimen>
+    <dimen name="FontDescription">14.0sp</dimen>
+    <dimen name="FontInfoHighlight">12.0sp</dimen>
+    <dimen name="FontLinkMedium">14.0sp</dimen>
+    <dimen name="FontWarning">12.0sp</dimen>
+    <dimen name="orders_history_order_item_group_caret_size">26.0dip</dimen>
+    <dimen name="orders_history_order_item_group_image_size">54.0dip</dimen>
+    <dimen name="orders_history_order_item_image_height">90.0dip</dimen>
+    <dimen name="orders_history_order_item_image_margin">12.0dip</dimen>
+    <dimen name="orders_history_order_item_image_width">90.0dip</dimen>
+    <dimen name="orders_history_order_item_progress_width">100.0dip</dimen>
+    <dimen name="text_size_big">24.0sp</dimen>
+    <dimen name="text_size_default">16.0sp</dimen>
+    <dimen name="text_size_huge">28.0sp</dimen>
+    <dimen name="text_size_medium">18.0sp</dimen>
+    <dimen name="text_size_medium_big">20.0sp</dimen>
+    <dimen name="text_size_small">14.0sp</dimen>
+    <dimen name="text_size_super_huge">30.0sp</dimen>
+    <dimen name="text_size_tiny">12.0sp</dimen>
+</resources>

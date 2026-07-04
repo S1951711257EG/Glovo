@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:id="@id/headline_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" android:paddingStart="@dimen/profile_menu_item_padding" android:paddingEnd="@dimen/profile_menu_item_padding" style="@style/FontTitle3Heavy"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

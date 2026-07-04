@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:gravity="center_horizontal" android:id="@id/text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxHeight="@dimen/popup_dialog_body_height" android:maxLines="6" android:lineSpacingExtra="@dimen/popup_dialog_body_extra_spacing" app:autoSizeMaxTextSize="@dimen/popup_dialog_body_text_max" app:autoSizeMinTextSize="@dimen/popup_dialog_body_text_min" app:autoSizeStepGranularity="1.0sp" app:autoSizeTextType="uniform" style="@style/FontBody"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

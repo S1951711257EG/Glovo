@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="300.0dip" android:layout_height="80.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="start" android:id="@id/loading_animation" android:paddingLeft="@dimen/spaceS" android:paddingRight="@dimen/spaceS" android:layout_width="200.0dip" android:layout_height="40.0dip" android:scaleType="fitXY" android:paddingHorizontal="@dimen/spaceS" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:lottie_autoPlay="true" app:lottie_fileName="address_map_tooltip.json" />
+</androidx.constraintlayout.widget.ConstraintLayout>

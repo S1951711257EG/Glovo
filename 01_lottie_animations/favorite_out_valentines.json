@@ -1,0 +1,5918 @@
+{
+  "v": "4.8.0",
+  "meta": {
+    "g": "LottieFiles AE 3.5.7",
+    "a": "",
+    "k": "",
+    "d": "",
+    "tc": ""
+  },
+  "fr": 60.014,
+  "ip": 29,
+  "op": 90,
+  "w": 40,
+  "h": 40,
+  "nm": "CT0084_interaction_heart_Xms_Out_Valentines",
+  "assets": [
+    {
+      "id": "image_0",
+      "w": 24,
+      "h": 16,
+      "u": "",
+      "p": "data:image/webp;base64,UklGRqgBAABXRUJQVlA4WAoAAAAQAAAAFwAADwAAQUxQSK4AAAABgFzbbiJJX7IKDI3DzMxMO1w2d+8HIpgEOoChnJs7goiYABpfQBiDAaKxs4oBwCb22eJjyXIHxBgRZtEkFLfff97Wu6kLIbgk8dlird1+KmadosNu1mvVx8mp6/ef+nYxJEZAne57eXFu7/P/66mY9bFhUPcoX2vMzj/cToREBaDenBR2X+frE9YwqG8YP9tarGUUNKj45+Nm2QoNzPasWnSKwaDWxQY0RLAANKZWUDgg1AAAAPAFAJ0BKhgAEAA+bSySRaQioZgEAEAGxLSAA6WaPU/Tz2AP06/z/AAfsAOzZRVdZNpW+rUn96AAAP76X6krs8Z3dP8W8wTHU4qYUzAzKXvwVdhks2q/LdNT0rm5/au42334k0PSn0Ma0Ap7ITd1j9NczxFVTJ21fb9O//4Z3AMba+l//dTC3BnJIUNuOedQ/jxvAYwAKe+j0VHMtwlRYc+JSZOidBoIMIvJufckfbQ/Jm5Hy/476/iMgKpK+5/1O/+K4yHfqw6Fz4d/eAU+jC4AAAAA",
+      "e": 1
+    },
+    {
+      "id": "image_1",
+      "w": 21,
+      "h": 13,
+      "u": "",
+      "p": "data:image/webp;base64,UklGRkwBAABXRUJQVlA4WAoAAAAQAAAAFAAADAAAQUxQSKgAAAABmTJE9D/gtNa2N3n/76P35rqKAjwD9EE6EzBB9RmAKnF4HBPgOgs0l8Cv0jaImACFbds22Ttpz0BwigIBkP6smblIOo0lsJSyp7svC0sAeIkjLTvmlkCYpFPsnZhEgABhLKfKZySt6MhY4cIINCkOhs4ShuaMj3VhJRUBPQtRIT6w5WfUBW2qsYsQLyBEMP6OJJ2pwkK8GBHADKW/nx8AwWiZKEkCCwRWUDggfgAAALADAJ0BKhUADQA+bSySRaQioZgEAEAGxLSAAfCzKSGSJ3nvfTrgAP7+h9NO3z3yUi8L69fjfe3sHL368fN5A9/UUa82d+H6SVKKyESF1X8pj7/gW48sMJEy5p7q7zqzwK/O+P/Pt/7Gq3tv/aPSvEjf+wRsmuvw6Tv0EYAAAA==",
+      "e": 1
+    },
+    {
+      "id": "image_2",
+      "w": 1,
+      "h": 1,
+      "u": "",
+      "p": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4WAoAAAAQAAAAAwAAAwAAQUxQSAkAAAABBxAREYiI/gcAVlA4IBgAAAAwAQCdASoEAAQAAUAmJaQAA3AA/v02aAA=",
+      "e": 1
+    },
+    {
+      "id": "image_3",
+      "w": 27,
+      "h": 34,
+      "u": "",
+      "p": "data:image/webp;base64,UklGRsYCAABXRUJQVlA4WAoAAAAQAAAAGgAAIQAAQUxQSKYBAAABmWWI6H+koRtb27KtQlJ3d61AM4igAasDOiB2ytCYBhhyxkmcIXMy53vRCjaumweXZy7c4bj7iZiACWiT87EtQI5pyRkIajBJJKchqCCBJDGnMNqOVoEc1VJME1ZtDwlASgnFtIh+qthPOMYD1pEckQTAWGs1Y63yssBA02zwd1KasLWTyWbro6/AQZtMccgBHJWkicpocwxxBEmVzaa5ZxqMfEophxWisbLbBDtRCCAVxpqrv4IC1F0m2gHSoCTlCKgAghIalfHmGSgaBCQ0GsCO/kYgGEmIQCRhtZnuXZcQKqWTbToAaU0pB/w2VTfrmQTjKEv0hrQWSokbdTXNXxaAf1fq5xgViCUp+vjFLL9Kypc19uiFWmlMEmzP/wcyfNliq49UtSUmIJVP8OXmPz1ArU1EgDrOYiPwZbt/ugtVTQMglcCXd//8F1TDaVQIff305PZRVDQ0G9ExVpjk3buegmo4TYFX2efdL1LFcLqBcuWf//uCqobTy1FZ67s+rJ/QcLqRUo640431ExrOsFAuBKsazjCWpAXDGccSQMPZFCCcv1ZQOCD6AAAAEAcAnQEqGwAiAD5lKo9FpCKhGq38AEAGRLSAAkmb0kc16ab/s+ur6AH6ADq1ZMLcP+F8lGNwpDQua9W323V7aEAA/v7NZljp4FWsdiQueZ74BVUm4yV/U/x/t/5G14KFiIvYptSBCiDJo70CdnGnLqazuSXXX1t17lv+9INwu1RklYI8yy+xzq2Z7jLiXhHHAt+Hp5MfkcWhdmSbpgKtzrkFFVvoMPu/Xdf/X0beKYic/LVDQ++20ef/57mfc605jR9zZ/6nDcfQR6H7O/WcT/7/7OQIAFVCCwsPY8RfBLYv9/J12b183R9U/q0bn2Z6OowPL6M5fqhAAA==",
+      "e": 1
+    },
+    {
+      "id": "image_4",
+      "w": 36,
+      "h": 34,
+      "u": "",
+      "p": "data:image/webp;base64,UklGRhgDAABXRUJQVlA4WAoAAAAQAAAAIwAAIQAAQUxQSM8BAAANoGNt2/K4ue/PZWJmZra7cI0biJeSky1xnxVgy5zRkSbpaJwy311IMq0gIiaAZ9k1aYu01iNJqmEBGlZJ20wVBAgTgirbZGNtCLFuQnNt2poNHEMAQSACmjOmAaj7pDv7w91d6czZiXvfSv9XbBq6/9b7C+S1V77yhc8/C84/+H6v5iZ1sP+5D07vD1d/vMt7p88ED398+789ZrXJbn1wkknAJ54xGPLTg+9tC4M7759mEhW5noM/X10x2SDsX+yfrM8mOgQYu68toTWQKLCIUARBiUdNCCtEEyS2ByiBEzBQkCI3RDw8tycUQAA6mAcWz4ObJt+88z1WxrrIyBsfnkQ2VH77+vdG0wDTkTc+PZO6ZfJw3/2lxTRsiJz++q8TjMHGNZaXLq5sMqWBcmbx+wmGuqWJq8sXljYJGXZ257djMMamnMx0efnC0gK0czu/H50MtTVyMtPlpYtLC+3c4rcjoRqbczLT1aULK4HOLn47UgON7TmZ6fLyxaV0bue3I6Uaj5qTma4uXlpy7vedI+XAePSczGT34gUWO0fIgfG4OZnZ8iI7R8yB8fg5mcGCw+DAeJI5mU1gODCebM4qXI8nnU3WNZ58WGg83XiiAFZQOCAiAQAAkAgAnQEqJAAiAD5tMpJGJCMhoS47+ACADYlpAAUQIct/g/9l5PvnP2AP1L9ADqO/0zL78fOaCOT7LlitKfJrZfjpIwxl3k9kMHzG+QAA/v7M0T0VrS6b6puPmAEmkcFq5HU3tXfG7uU8W/vSXHb3GuhrtWgtflLtfWHsNsFCW2S/PlBLrsAA8rgiH962vkC0JAPb7JXqfNdBH8RrpT0+0Tt5mnVyx/J3KcQZfwvxv6bEuHDF64kXzSeVzPZhsckTM0F7lhJRKcqjP29Im9dv+c0Q9C/l5l6fgNNKNjxCTBN331Wr5PBgTVgH8tmMLuDkwoK8RaVuBp4S4Yl3JsaHbLABf7KTYOGeLWp50BlAROK3jXzgPfLPVqa1QzsBY9WgAAA=",
+      "e": 1
+    }
+  ],
+  "layers": [
+    {
+      "ind": 1,
+      "ty": 3,
+      "nm": "Null 2",
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 0,
+          "k": 0,
+          "ix": 11
+        },
+        "r": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.289
+                ],
+                "y": [
+                  1
+                ]
+              },
+              "o": {
+                "x": [
+                  0.802
+                ],
+                "y": [
+                  0
+                ]
+              },
+              "t": 0,
+              "s": [
+                0
+              ]
+            },
+            {
+              "i": {
+                "x": [
+                  0.667
+                ],
+                "y": [
+                  1
+                ]
+              },
+              "o": {
+                "x": [
+                  0.579
+                ],
+                "y": [
+                  0
+                ]
+              },
+              "t": 5,
+              "s": [
+                16
+              ]
+            },
+            {
+              "i": {
+                "x": [
+                  0.667
+                ],
+                "y": [
+                  1
+                ]
+              },
+              "o": {
+                "x": [
+                  0.602
+                ],
+                "y": [
+                  0
+                ]
+              },
+              "t": 17,
+              "s": [
+                -15
+              ]
+            },
+            {
+              "i": {
+                "x": [
+                  0.608
+                ],
+                "y": [
+                  0.574
+                ]
+              },
+              "o": {
+                "x": [
+                  0.27
+                ],
+                "y": [
+                  0.23
+                ]
+              },
+              "t": 28,
+              "s": [
+                0
+              ]
+            },
+            {
+              "t": 29,
+              "s": [
+                1.358
+              ]
+            }
+          ],
+          "ix": 10
+        },
+        "p": {
+          "a": 0,
+          "k": [
+            20,
+            20,
+            0
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            0,
+            0,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.111,
+                  0.111,
+                  0.667
+                ],
+                "y": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "o": {
+                "x": [
+                  1,
+                  1,
+                  0.333
+                ],
+                "y": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "t": 0,
+              "s": [
+                100,
+                100,
+                100
+              ]
+            },
+            {
+              "i": {
+                "x": [
+                  0.667,
+                  0.667,
+                  0.667
+                ],
+                "y": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "o": {
+                "x": [
+                  0.746,
+                  0.746,
+                  0.333
+                ],
+                "y": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "t": 4,
+              "s": [
+                80,
+                80,
+                100
+              ]
+            },
+            {
+              "i": {
+                "x": [
+                  0.667,
+                  0.667,
+                  0.667
+                ],
+                "y": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "o": {
+                "x": [
+                  0.333,
+                  0.333,
+                  0.333
+                ],
+                "y": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "t": 16,
+              "s": [
+                110,
+                110,
+                100
+              ]
+            },
+            {
+              "i": {
+                "x": [
+                  0.608,
+                  0.608,
+                  0.608
+                ],
+                "y": [
+                  0.574,
+                  0.574,
+                  0.612
+                ]
+              },
+              "o": {
+                "x": [
+                  0.27,
+                  0.27,
+                  0.27
+                ],
+                "y": [
+                  0.23,
+                  0.23,
+                  0.209
+                ]
+              },
+              "t": 28,
+              "s": [
+                100,
+                100,
+                100
+              ]
+            },
+            {
+              "t": 29,
+              "s": [
+                100.543,
+                100.543,
+                100
+              ]
+            }
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "ip": 0,
+      "op": 121,
+      "st": 0
+    },
+    {
+      "ind": 2,
+      "ty": 4,
+      "nm": "Stroke Outlines 8",
+      "parent": 8,
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.833
+                ],
+                "y": [
+                  0.833
+                ]
+              },
+              "o": {
+                "x": [
+                  0.167
+                ],
+                "y": [
+                  0.167
+                ]
+              },
+              "t": 50,
+              "s": [
+                100
+              ]
+            },
+            {
+              "t": 58,
+              "s": [
+                0
+              ]
+            }
+          ],
+          "ix": 11
+        },
+        "r": {
+          "a": 0,
+          "k": 0.271,
+          "ix": 10,
+          "x": "var $bm_rt;\n$bm_rt = thisComp.layer('Fill Outlines 2').transform.rotation;"
+        },
+        "p": {
+          "a": 0,
+          "k": [
+            11.508,
+            10.497,
+            0
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            17.883,
+            16.886,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 0,
+          "k": [
+            108.108,
+            108.108,
+            100
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "shapes": [
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -2.501,
+                      2.555
+                    ],
+                    [
+                      -2.501,
+                      -2.555
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.091,
+                      -0.156
+                    ],
+                    [
+                      0.117,
+                      -0.063
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      -2.501,
+                      -2.555
+                    ],
+                    [
+                      2.501,
+                      -2.555
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.149,
+                      0.159
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      -9.624,
+                      0.988
+                    ],
+                    [
+                      -9.624,
+                      -8.264
+                    ],
+                    [
+                      -0.566,
+                      -8.264
+                    ],
+                    [
+                      0,
+                      -7.686
+                    ],
+                    [
+                      -2.255,
+                      -0.302
+                    ],
+                    [
+                      2.427,
+                      2.709
+                    ],
+                    [
+                      0,
+                      10.82
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1"
+            },
+            {
+              "ty": "st",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 3
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 4
+              },
+              "w": {
+                "a": 0,
+                "k": 2.3,
+                "ix": 5
+              },
+              "lc": 2,
+              "lj": 2,
+              "nm": "Stroke 1"
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  17.875,
+                  16.569
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Group 1",
+          "cix": 2,
+          "ix": 1
+        }
+      ],
+      "ip": 30,
+      "op": 121,
+      "st": 0
+    },
+    {
+      "ind": 3,
+      "ty": 4,
+      "nm": "Stroke Outlines 7",
+      "parent": 6,
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.833
+                ],
+                "y": [
+                  0.833
+                ]
+              },
+              "o": {
+                "x": [
+                  0.167
+                ],
+                "y": [
+                  0.167
+                ]
+              },
+              "t": 50,
+              "s": [
+                100
+              ]
+            },
+            {
+              "t": 58,
+              "s": [
+                0
+              ]
+            }
+          ],
+          "ix": 11
+        },
+        "r": {
+          "a": 0,
+          "k": 2.987,
+          "ix": 10,
+          "x": "var $bm_rt;\n$bm_rt = thisComp.layer('Fill Outlines 2').transform.rotation;"
+        },
+        "p": {
+          "a": 0,
+          "k": [
+            11.509,
+            10.498,
+            0
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            17.883,
+            16.886,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 0,
+          "k": [
+            109.286,
+            109.286,
+            100
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "shapes": [
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -0.014,
+                      -0.009
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -2.501,
+                      -2.555
+                    ],
+                    [
+                      2.501,
+                      -2.555
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      -0.165,
+                      -0.081
+                    ],
+                    [
+                      0.016,
+                      -0.044
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      2.501,
+                      -2.555
+                    ],
+                    [
+                      2.501,
+                      2.555
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      1.925,
+                      2.371
+                    ],
+                    [
+                      -2.255,
+                      -0.296
+                    ],
+                    [
+                      0,
+                      -7.686
+                    ],
+                    [
+                      0.566,
+                      -8.264
+                    ],
+                    [
+                      9.624,
+                      -8.264
+                    ],
+                    [
+                      9.624,
+                      0.988
+                    ],
+                    [
+                      0,
+                      10.82
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1"
+            },
+            {
+              "ty": "st",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 3
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 4
+              },
+              "w": {
+                "a": 0,
+                "k": 2.3,
+                "ix": 5
+              },
+              "lc": 2,
+              "lj": 2,
+              "nm": "Stroke 1"
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  17.875,
+                  16.569
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Group 1",
+          "cix": 2,
+          "ix": 1
+        }
+      ],
+      "ip": 30,
+      "op": 121,
+      "st": 0
+    },
+    {
+      "ind": 4,
+      "ty": 4,
+      "nm": "Stroke Outlines 10",
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.833
+                ],
+                "y": [
+                  0.833
+                ]
+              },
+              "o": {
+                "x": [
+                  0.167
+                ],
+                "y": [
+                  0.167
+                ]
+              },
+              "t": 59,
+              "s": [
+                0
+              ]
+            },
+            {
+              "t": 66,
+              "s": [
+                100
+              ]
+            }
+          ],
+          "ix": 11
+        },
+        "r": {
+          "a": 0,
+          "k": 0,
+          "ix": 10,
+          "x": "var $bm_rt;\n$bm_rt = thisComp.layer('Fill Outlines 2').transform.rotation;"
+        },
+        "p": {
+          "a": 0,
+          "k": [
+            20.008,
+            20,
+            0
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            17.883,
+            16.886,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 0,
+          "k": [
+            80.421,
+            80.421,
+            100
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "shapes": [
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -2.501,
+                      2.555
+                    ],
+                    [
+                      -2.501,
+                      -2.555
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -2.501,
+                      -2.555
+                    ],
+                    [
+                      2.501,
+                      -2.555
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      -2.501,
+                      -2.555
+                    ],
+                    [
+                      2.501,
+                      -2.555
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      2.501,
+                      -2.555
+                    ],
+                    [
+                      2.501,
+                      2.555
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      -9.624,
+                      0.988
+                    ],
+                    [
+                      -9.624,
+                      -8.264
+                    ],
+                    [
+                      -0.566,
+                      -8.264
+                    ],
+                    [
+                      0,
+                      -7.686
+                    ],
+                    [
+                      0.566,
+                      -8.264
+                    ],
+                    [
+                      9.624,
+                      -8.264
+                    ],
+                    [
+                      9.624,
+                      0.988
+                    ],
+                    [
+                      0,
+                      10.82
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1"
+            },
+            {
+              "ty": "st",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 3
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 4
+              },
+              "w": {
+                "a": 0,
+                "k": 2.3,
+                "ix": 5
+              },
+              "lc": 2,
+              "lj": 2,
+              "nm": "Stroke 1"
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  17.875,
+                  16.569
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Group 1",
+          "cix": 2,
+          "ix": 1
+        }
+      ],
+      "ip": 58,
+      "op": 122,
+      "st": 61
+    },
+    {
+      "ind": 5,
+      "ty": 4,
+      "nm": "Stroke Outlines",
+      "parent": 1,
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 0,
+          "k": 100,
+          "ix": 11
+        },
+        "r": {
+          "a": 0,
+          "k": 0,
+          "ix": 10,
+          "x": "var $bm_rt;\n$bm_rt = thisComp.layer('Fill Outlines 2').transform.rotation;"
+        },
+        "p": {
+          "a": 0,
+          "k": [
+            0.008,
+            0,
+            0
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            17.883,
+            16.886,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 0,
+          "k": [
+            80.421,
+            80.421,
+            100
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "shapes": [
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -2.501,
+                      2.555
+                    ],
+                    [
+                      -2.501,
+                      -2.555
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -2.501,
+                      -2.555
+                    ],
+                    [
+                      2.501,
+                      -2.555
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      -2.501,
+                      -2.555
+                    ],
+                    [
+                      2.501,
+                      -2.555
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      2.501,
+                      -2.555
+                    ],
+                    [
+                      2.501,
+                      2.555
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      -9.624,
+                      0.988
+                    ],
+                    [
+                      -9.624,
+                      -8.264
+                    ],
+                    [
+                      -0.566,
+                      -8.264
+                    ],
+                    [
+                      0,
+                      -7.686
+                    ],
+                    [
+                      0.566,
+                      -8.264
+                    ],
+                    [
+                      9.624,
+                      -8.264
+                    ],
+                    [
+                      9.624,
+                      0.988
+                    ],
+                    [
+                      0,
+                      10.82
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1"
+            },
+            {
+              "ty": "st",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 3
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 4
+              },
+              "w": {
+                "a": 0,
+                "k": 2.3,
+                "ix": 5
+              },
+              "lc": 2,
+              "lj": 2,
+              "nm": "Stroke 1"
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  17.875,
+                  16.569
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Group 1",
+          "cix": 2,
+          "ix": 1
+        }
+      ],
+      "ip": 0,
+      "op": 30,
+      "st": 0
+    },
+    {
+      "ind": 6,
+      "ty": 4,
+      "nm": "Filled right",
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.833
+                ],
+                "y": [
+                  0.833
+                ]
+              },
+              "o": {
+                "x": [
+                  0.167
+                ],
+                "y": [
+                  0.167
+                ]
+              },
+              "t": 50,
+              "s": [
+                100
+              ]
+            },
+            {
+              "t": 58,
+              "s": [
+                0
+              ]
+            }
+          ],
+          "ix": 11
+        },
+        "r": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.833
+                ],
+                "y": [
+                  0.833
+                ]
+              },
+              "o": {
+                "x": [
+                  0.167
+                ],
+                "y": [
+                  0.167
+                ]
+              },
+              "t": 29,
+              "s": [
+                -1.629
+              ]
+            },
+            {
+              "t": 50,
+              "s": [
+                -10.629
+              ]
+            }
+          ],
+          "ix": 10
+        },
+        "p": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": 0.833,
+                "y": 0.833
+              },
+              "o": {
+                "x": 0.167,
+                "y": 0.167
+              },
+              "t": 29,
+              "s": [
+                20.002,
+                20.002,
+                0
+              ],
+              "to": [
+                0,
+                0,
+                0
+              ],
+              "ti": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 30,
+              "s": [
+                20.127,
+                27.69,
+                0
+              ]
+            }
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": 0.833,
+                "y": 0.833
+              },
+              "o": {
+                "x": 0.167,
+                "y": 0.167
+              },
+              "t": 29,
+              "s": [
+                11.5,
+                10.5,
+                0
+              ],
+              "to": [
+                0,
+                0,
+                0
+              ],
+              "ti": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 30,
+              "s": [
+                11.373,
+                20.891,
+                0
+              ]
+            }
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.68,
+                  0.68,
+                  0.667
+                ],
+                "y": [
+                  0.959,
+                  0.959,
+                  -7.28
+                ]
+              },
+              "o": {
+                "x": [
+                  0.348,
+                  0.348,
+                  0.333
+                ],
+                "y": [
+                  -0.002,
+                  -0.002,
+                  0
+                ]
+              },
+              "t": 1,
+              "s": [
+                0,
+                0,
+                100
+              ]
+            },
+            {
+              "i": {
+                "x": [
+                  0.657,
+                  0.657,
+                  0.667
+                ],
+                "y": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "o": {
+                "x": [
+                  0.441,
+                  0.441,
+                  0.333
+                ],
+                "y": [
+                  -0.119,
+                  -0.119,
+                  1.38
+                ]
+              },
+              "t": 19,
+              "s": [
+                80.421,
+                80.421,
+                100
+              ]
+            },
+            {
+              "i": {
+                "x": [
+                  0.833,
+                  0.833,
+                  0.833
+                ],
+                "y": [
+                  0.833,
+                  0.833,
+                  0.833
+                ]
+              },
+              "o": {
+                "x": [
+                  0.167,
+                  0.167,
+                  0.167
+                ],
+                "y": [
+                  0.167,
+                  0.167,
+                  0.167
+                ]
+              },
+              "t": 22,
+              "s": [
+                73.988,
+                73.988,
+                100
+              ]
+            },
+            {
+              "t": 30,
+              "s": [
+                73.988,
+                73.988,
+                100
+              ]
+            }
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "shapes": [
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -0.082,
+                      0.092
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -2.501,
+                      -2.555
+                    ],
+                    [
+                      2.501,
+                      -2.555
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      -0.3,
+                      -0.135
+                    ],
+                    [
+                      0.061,
+                      -0.13
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      2.501,
+                      -2.555
+                    ],
+                    [
+                      2.501,
+                      2.555
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      2.627,
+                      2.246
+                    ],
+                    [
+                      -2.585,
+                      -0.634
+                    ],
+                    [
+                      0,
+                      -8.005
+                    ],
+                    [
+                      0.566,
+                      -8.584
+                    ],
+                    [
+                      9.624,
+                      -8.584
+                    ],
+                    [
+                      9.624,
+                      0.669
+                    ],
+                    [
+                      0,
+                      10.5
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1"
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [
+                  0.71,
+                  0.11,
+                  0.11,
+                  1
+                ],
+                "ix": 4
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 5
+              },
+              "r": 1,
+              "nm": "Fill 1"
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  11.5,
+                  10.5
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Group 2",
+          "cix": 2,
+          "ix": 1
+        }
+      ],
+      "ip": 30,
+      "op": 83,
+      "st": 0
+    },
+    {
+      "ind": 7,
+      "ty": 4,
+      "nm": "Filled Left",
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.833
+                ],
+                "y": [
+                  0.833
+                ]
+              },
+              "o": {
+                "x": [
+                  0.167
+                ],
+                "y": [
+                  0.167
+                ]
+              },
+              "t": 50,
+              "s": [
+                100
+              ]
+            },
+            {
+              "t": 58,
+              "s": [
+                0
+              ]
+            }
+          ],
+          "ix": 11
+        },
+        "r": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.833
+                ],
+                "y": [
+                  0.833
+                ]
+              },
+              "o": {
+                "x": [
+                  0.167
+                ],
+                "y": [
+                  0.167
+                ]
+              },
+              "t": 29,
+              "s": [
+                -1.629
+              ]
+            },
+            {
+              "t": 50,
+              "s": [
+                -55.629
+              ]
+            }
+          ],
+          "ix": 10
+        },
+        "p": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": 0.833,
+                "y": 0.833
+              },
+              "o": {
+                "x": 0.167,
+                "y": 0.167
+              },
+              "t": 29,
+              "s": [
+                20.002,
+                20.002,
+                0
+              ],
+              "to": [
+                0,
+                0,
+                0
+              ],
+              "ti": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 30,
+              "s": [
+                20.248,
+                27.769,
+                0
+              ]
+            }
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": 0.833,
+                "y": 0.833
+              },
+              "o": {
+                "x": 0.167,
+                "y": 0.167
+              },
+              "t": 29,
+              "s": [
+                11.5,
+                10.5,
+                0
+              ],
+              "to": [
+                0,
+                0,
+                0
+              ],
+              "ti": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 30,
+              "s": [
+                11.534,
+                21.002,
+                0
+              ]
+            }
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.68,
+                  0.68,
+                  0.667
+                ],
+                "y": [
+                  0.959,
+                  0.959,
+                  -7.28
+                ]
+              },
+              "o": {
+                "x": [
+                  0.348,
+                  0.348,
+                  0.333
+                ],
+                "y": [
+                  -0.002,
+                  -0.002,
+                  0
+                ]
+              },
+              "t": 1,
+              "s": [
+                0,
+                0,
+                100
+              ]
+            },
+            {
+              "i": {
+                "x": [
+                  0.657,
+                  0.657,
+                  0.667
+                ],
+                "y": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "o": {
+                "x": [
+                  0.441,
+                  0.441,
+                  0.333
+                ],
+                "y": [
+                  -0.119,
+                  -0.119,
+                  1.38
+                ]
+              },
+              "t": 19,
+              "s": [
+                80.421,
+                80.421,
+                100
+              ]
+            },
+            {
+              "i": {
+                "x": [
+                  0.833,
+                  0.833,
+                  0.833
+                ],
+                "y": [
+                  0.833,
+                  0.833,
+                  0.833
+                ]
+              },
+              "o": {
+                "x": [
+                  0.167,
+                  0.167,
+                  0.167
+                ],
+                "y": [
+                  0.167,
+                  0.167,
+                  0.167
+                ]
+              },
+              "t": 22,
+              "s": [
+                73.988,
+                73.988,
+                100
+              ]
+            },
+            {
+              "t": 30,
+              "s": [
+                73.988,
+                73.988,
+                100
+              ]
+            }
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "shapes": [
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -2.501,
+                      2.555
+                    ],
+                    [
+                      -2.501,
+                      -2.555
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -0.009,
+                      -0.034
+                    ],
+                    [
+                      0.268,
+                      0.198
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      -2.501,
+                      -2.555
+                    ],
+                    [
+                      2.501,
+                      -2.555
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -0.14,
+                      0.019
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      -9.624,
+                      0.669
+                    ],
+                    [
+                      -9.624,
+                      -8.584
+                    ],
+                    [
+                      -0.566,
+                      -8.584
+                    ],
+                    [
+                      0,
+                      -8.005
+                    ],
+                    [
+                      -2.567,
+                      -0.586
+                    ],
+                    [
+                      2.645,
+                      2.274
+                    ],
+                    [
+                      0,
+                      10.5
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1"
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [
+                  0.71,
+                  0.11,
+                  0.11,
+                  1
+                ],
+                "ix": 4
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 5
+              },
+              "r": 1,
+              "nm": "Fill 1"
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  11.5,
+                  10.5
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Group 1",
+          "cix": 2,
+          "ix": 1
+        }
+      ],
+      "ip": 30,
+      "op": 83,
+      "st": 0
+    },
+    {
+      "ind": 8,
+      "ty": 3,
+      "nm": "Fill Outlines 4",
+      "parent": 5,
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.833
+                ],
+                "y": [
+                  0.833
+                ]
+              },
+              "o": {
+                "x": [
+                  0.167
+                ],
+                "y": [
+                  0.167
+                ]
+              },
+              "t": 50,
+              "s": [
+                100
+              ]
+            },
+            {
+              "t": 58,
+              "s": [
+                0
+              ]
+            }
+          ],
+          "ix": 11
+        },
+        "r": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.833
+                ],
+                "y": [
+                  0.833
+                ]
+              },
+              "o": {
+                "x": [
+                  0.167
+                ],
+                "y": [
+                  0.167
+                ]
+              },
+              "t": 29,
+              "s": [
+                -0.815
+              ]
+            },
+            {
+              "t": 50,
+              "s": [
+                -54.815
+              ]
+            }
+          ],
+          "ix": 10
+        },
+        "p": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": 0.833,
+                "y": 0.833
+              },
+              "o": {
+                "x": 0.167,
+                "y": 0.167
+              },
+              "t": 29,
+              "s": [
+                17.875,
+                16.889,
+                0
+              ],
+              "to": [
+                0,
+                0,
+                0
+              ],
+              "ti": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 30,
+              "s": [
+                18.044,
+                26.55,
+                0
+              ]
+            }
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": 0.833,
+                "y": 0.833
+              },
+              "o": {
+                "x": 0.167,
+                "y": 0.167
+              },
+              "t": 29,
+              "s": [
+                11.5,
+                10.5,
+                0
+              ],
+              "to": [
+                0,
+                0,
+                0
+              ],
+              "ti": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 30,
+              "s": [
+                11.534,
+                21.002,
+                0
+              ]
+            }
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.68,
+                  0.68,
+                  0.667
+                ],
+                "y": [
+                  0.959,
+                  0.959,
+                  -7.28
+                ]
+              },
+              "o": {
+                "x": [
+                  0.348,
+                  0.348,
+                  0.333
+                ],
+                "y": [
+                  -0.002,
+                  -0.002,
+                  0
+                ]
+              },
+              "t": 1,
+              "s": [
+                0,
+                0,
+                100
+              ]
+            },
+            {
+              "i": {
+                "x": [
+                  0.657,
+                  0.657,
+                  0.667
+                ],
+                "y": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "o": {
+                "x": [
+                  0.441,
+                  0.441,
+                  0.333
+                ],
+                "y": [
+                  -0.119,
+                  -0.119,
+                  1.38
+                ]
+              },
+              "t": 19,
+              "s": [
+                100,
+                100,
+                100
+              ]
+            },
+            {
+              "i": {
+                "x": [
+                  0.833,
+                  0.833,
+                  0.833
+                ],
+                "y": [
+                  0.833,
+                  0.833,
+                  0.833
+                ]
+              },
+              "o": {
+                "x": [
+                  0.167,
+                  0.167,
+                  0.167
+                ],
+                "y": [
+                  0.167,
+                  0.167,
+                  0.167
+                ]
+              },
+              "t": 22,
+              "s": [
+                92,
+                92,
+                100
+              ]
+            },
+            {
+              "t": 30,
+              "s": [
+                92,
+                92,
+                100
+              ]
+            }
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "ip": 30,
+      "op": 83,
+      "st": 0
+    },
+    {
+      "ind": 9,
+      "ty": 4,
+      "nm": "Fill Outlines 2",
+      "parent": 5,
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 0,
+          "k": 100,
+          "ix": 11
+        },
+        "r": {
+          "a": 0,
+          "k": -0.815,
+          "ix": 10
+        },
+        "p": {
+          "a": 0,
+          "k": [
+            17.875,
+            16.889,
+            0
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            11.5,
+            10.5,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.68,
+                  0.68,
+                  0.667
+                ],
+                "y": [
+                  0.959,
+                  0.959,
+                  -7.28
+                ]
+              },
+              "o": {
+                "x": [
+                  0.348,
+                  0.348,
+                  0.333
+                ],
+                "y": [
+                  -0.002,
+                  -0.002,
+                  0
+                ]
+              },
+              "t": 1,
+              "s": [
+                0,
+                0,
+                100
+              ]
+            },
+            {
+              "i": {
+                "x": [
+                  0.657,
+                  0.657,
+                  0.667
+                ],
+                "y": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "o": {
+                "x": [
+                  0.441,
+                  0.441,
+                  0.333
+                ],
+                "y": [
+                  -0.119,
+                  -0.119,
+                  1.38
+                ]
+              },
+              "t": 19,
+              "s": [
+                100,
+                100,
+                100
+              ]
+            },
+            {
+              "i": {
+                "x": [
+                  0.833,
+                  0.833,
+                  0.833
+                ],
+                "y": [
+                  0.833,
+                  0.833,
+                  0.833
+                ]
+              },
+              "o": {
+                "x": [
+                  0.167,
+                  0.167,
+                  0.167
+                ],
+                "y": [
+                  0.167,
+                  0.167,
+                  0.167
+                ]
+              },
+              "t": 22,
+              "s": [
+                92,
+                92,
+                100
+              ]
+            },
+            {
+              "t": 30,
+              "s": [
+                92,
+                92,
+                100
+              ]
+            }
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "shapes": [
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -2.501,
+                      2.555
+                    ],
+                    [
+                      -2.501,
+                      -2.555
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      -2.501,
+                      -2.555
+                    ],
+                    [
+                      2.501,
+                      -2.555
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      -2.501,
+                      -2.555
+                    ],
+                    [
+                      2.501,
+                      -2.555
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      2.501,
+                      -2.555
+                    ],
+                    [
+                      2.501,
+                      2.555
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      -9.624,
+                      0.669
+                    ],
+                    [
+                      -9.624,
+                      -8.584
+                    ],
+                    [
+                      -0.566,
+                      -8.584
+                    ],
+                    [
+                      0,
+                      -8.005
+                    ],
+                    [
+                      0.566,
+                      -8.584
+                    ],
+                    [
+                      9.624,
+                      -8.584
+                    ],
+                    [
+                      9.624,
+                      0.669
+                    ],
+                    [
+                      0,
+                      10.5
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1"
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [
+                  0.71,
+                  0.11,
+                  0.11,
+                  1
+                ],
+                "ix": 4
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 5
+              },
+              "r": 1,
+              "nm": "Fill 1"
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  11.5,
+                  10.5
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Group 1",
+          "cix": 2,
+          "ix": 1
+        }
+      ],
+      "ip": 0,
+      "op": 30,
+      "st": 0
+    },
+    {
+      "ind": 10,
+      "ty": 4,
+      "nm": "Stroke Outlines 9",
+      "parent": 6,
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.833
+                ],
+                "y": [
+                  0.833
+                ]
+              },
+              "o": {
+                "x": [
+                  0.167
+                ],
+                "y": [
+                  0.167
+                ]
+              },
+              "t": 50,
+              "s": [
+                100
+              ]
+            },
+            {
+              "t": 55,
+              "s": [
+                0
+              ]
+            }
+          ],
+          "ix": 11
+        },
+        "r": {
+          "a": 0,
+          "k": -110.6,
+          "ix": 10
+        },
+        "p": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": 0.833,
+                "y": 0.833
+              },
+              "o": {
+                "x": 0.167,
+                "y": 0.167
+              },
+              "t": 16,
+              "s": [
+                -57.349,
+                40.137,
+                0
+              ],
+              "to": [
+                0,
+                0,
+                0
+              ],
+              "ti": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 29,
+              "s": [
+                -5.607,
+                19,
+                0
+              ]
+            }
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            17.883,
+            16.886,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 0,
+          "k": [
+            49.214,
+            49.214,
+            100
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "shapes": [
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      12.216,
+                      67.801
+                    ],
+                    [
+                      12.06,
+                      91.478
+                    ]
+                  ],
+                  "c": false
+                },
+                "ix": 2
+              },
+              "nm": "Path 1"
+            },
+            {
+              "ty": "st",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 3
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 4
+              },
+              "w": {
+                "a": 0,
+                "k": 2,
+                "ix": 5
+              },
+              "lc": 1,
+              "lj": 1,
+              "ml": 4,
+              "nm": "Stroke 1"
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 4
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 5
+              },
+              "r": 1,
+              "nm": "Fill 1"
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  7,
+                  0
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Shape 1",
+          "cix": 2,
+          "ix": 1
+        },
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ty": "sr",
+              "sy": 1,
+              "d": 1,
+              "pt": {
+                "a": 0,
+                "k": 3,
+                "ix": 3
+              },
+              "p": {
+                "a": 0,
+                "k": [
+                  -14,
+                  34
+                ],
+                "ix": 4
+              },
+              "r": {
+                "a": 0,
+                "k": 300.081,
+                "ix": 5
+              },
+              "ir": {
+                "a": 0,
+                "k": 2.548,
+                "ix": 6
+              },
+              "is": {
+                "a": 0,
+                "k": 0,
+                "ix": 8
+              },
+              "or": {
+                "a": 0,
+                "k": 5.097,
+                "ix": 7
+              },
+              "os": {
+                "a": 0,
+                "k": 0,
+                "ix": 9
+              },
+              "ix": 1,
+              "nm": "Polystar Path 1"
+            },
+            {
+              "ty": "st",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 3
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 4
+              },
+              "w": {
+                "a": 0,
+                "k": 2,
+                "ix": 5
+              },
+              "lc": 2,
+              "lj": 2,
+              "nm": "Stroke 1"
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 4
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 5
+              },
+              "r": 1,
+              "nm": "Fill 1"
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  33.286,
+                  59.271
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Polystar 1",
+          "cix": 2,
+          "ix": 2
+        }
+      ],
+      "ip": 30,
+      "op": 71,
+      "st": 11
+    },
+    {
+      "ind": 11,
+      "ty": 4,
+      "nm": "Stroke Outlines 5",
+      "parent": 8,
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.833
+                ],
+                "y": [
+                  0.833
+                ]
+              },
+              "o": {
+                "x": [
+                  0.167
+                ],
+                "y": [
+                  0.167
+                ]
+              },
+              "t": 50,
+              "s": [
+                100
+              ]
+            },
+            {
+              "t": 55,
+              "s": [
+                0
+              ]
+            }
+          ],
+          "ix": 11
+        },
+        "r": {
+          "a": 0,
+          "k": -108.457,
+          "ix": 10
+        },
+        "p": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": 0.833,
+                "y": 0.833
+              },
+              "o": {
+                "x": 0.167,
+                "y": 0.167
+              },
+              "t": 16,
+              "s": [
+                -58.015,
+                37.547,
+                0
+              ],
+              "to": [
+                0,
+                0,
+                0
+              ],
+              "ti": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 29,
+              "s": [
+                -5.519,
+                18.359,
+                0
+              ]
+            }
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            17.883,
+            16.886,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 0,
+          "k": [
+            49.214,
+            49.214,
+            100
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "shapes": [
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      17.852,
+                      33.304
+                    ],
+                    [
+                      23.967,
+                      27.396
+                    ],
+                    [
+                      24.424,
+                      32.631
+                    ],
+                    [
+                      18.06,
+                      38.351
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1"
+            },
+            {
+              "ty": "st",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 3
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 4
+              },
+              "w": {
+                "a": 0,
+                "k": 2,
+                "ix": 5
+              },
+              "lc": 2,
+              "lj": 2,
+              "nm": "Stroke 1"
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 4
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 5
+              },
+              "r": 1,
+              "nm": "Fill 1"
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  -0.135,
+                  -8.268
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Shape 2",
+          "cix": 2,
+          "ix": 1
+        },
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      10.729,
+                      27.883
+                    ],
+                    [
+                      11.204,
+                      48.408
+                    ]
+                  ],
+                  "c": false
+                },
+                "ix": 2
+              },
+              "nm": "Path 1"
+            },
+            {
+              "ty": "st",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 3
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 4
+              },
+              "w": {
+                "a": 0,
+                "k": 2,
+                "ix": 5
+              },
+              "lc": 1,
+              "lj": 1,
+              "ml": 4,
+              "nm": "Stroke 1"
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 4
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 5
+              },
+              "r": 1,
+              "nm": "Fill 1"
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  7,
+                  0
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Shape 1",
+          "cix": 2,
+          "ix": 2
+        },
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      17.852,
+                      33.304
+                    ],
+                    [
+                      11.379,
+                      29.106
+                    ],
+                    [
+                      11.836,
+                      34.342
+                    ],
+                    [
+                      18.06,
+                      38.351
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1"
+            },
+            {
+              "ty": "st",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 3
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 4
+              },
+              "w": {
+                "a": 0,
+                "k": 2,
+                "ix": 5
+              },
+              "lc": 2,
+              "lj": 2,
+              "nm": "Stroke 1"
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 4
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 5
+              },
+              "r": 1,
+              "nm": "Fill 1"
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  -0.135,
+                  -8.268
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0.058,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Shape 3",
+          "cix": 2,
+          "ix": 5
+        }
+      ],
+      "ip": 30,
+      "op": 71,
+      "st": 11
+    },
+    {
+      "ind": 12,
+      "ty": 4,
+      "nm": "Stroke Outlines 4",
+      "parent": 5,
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 0,
+          "k": 100,
+          "ix": 11
+        },
+        "r": {
+          "a": 0,
+          "k": -111.306,
+          "ix": 10
+        },
+        "p": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": 0.833,
+                "y": 0.833
+              },
+              "o": {
+                "x": 0.167,
+                "y": 0.167
+              },
+              "t": 5,
+              "s": [
+                -45.937,
+                44.174,
+                0
+              ],
+              "to": [
+                0,
+                0,
+                0
+              ],
+              "ti": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 18,
+              "s": [
+                1.964,
+                24.718,
+                0
+              ]
+            }
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            17.883,
+            16.886,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 0,
+          "k": [
+            45.523,
+            45.523,
+            100
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "shapes": [
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      17.852,
+                      33.304
+                    ],
+                    [
+                      23.967,
+                      27.396
+                    ],
+                    [
+                      24.424,
+                      32.631
+                    ],
+                    [
+                      18.06,
+                      38.351
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1"
+            },
+            {
+              "ty": "st",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 3
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 4
+              },
+              "w": {
+                "a": 0,
+                "k": 2,
+                "ix": 5
+              },
+              "lc": 2,
+              "lj": 2,
+              "nm": "Stroke 1"
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 4
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 5
+              },
+              "r": 1,
+              "nm": "Fill 1"
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  -0.135,
+                  -8.268
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Shape 2",
+          "cix": 2,
+          "ix": 1
+        },
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      10.729,
+                      27.883
+                    ],
+                    [
+                      12.06,
+                      91.478
+                    ]
+                  ],
+                  "c": false
+                },
+                "ix": 2
+              },
+              "nm": "Path 1"
+            },
+            {
+              "ty": "st",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 3
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 4
+              },
+              "w": {
+                "a": 0,
+                "k": 2,
+                "ix": 5
+              },
+              "lc": 1,
+              "lj": 1,
+              "ml": 4,
+              "nm": "Stroke 1"
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 4
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 5
+              },
+              "r": 1,
+              "nm": "Fill 1"
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  7,
+                  0
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Shape 1",
+          "cix": 2,
+          "ix": 2
+        },
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ty": "sr",
+              "sy": 1,
+              "d": 1,
+              "pt": {
+                "a": 0,
+                "k": 3,
+                "ix": 3
+              },
+              "p": {
+                "a": 0,
+                "k": [
+                  -14,
+                  34
+                ],
+                "ix": 4
+              },
+              "r": {
+                "a": 0,
+                "k": 300.081,
+                "ix": 5
+              },
+              "ir": {
+                "a": 0,
+                "k": 2.548,
+                "ix": 6
+              },
+              "is": {
+                "a": 0,
+                "k": 0,
+                "ix": 8
+              },
+              "or": {
+                "a": 0,
+                "k": 5.097,
+                "ix": 7
+              },
+              "os": {
+                "a": 0,
+                "k": 0,
+                "ix": 9
+              },
+              "ix": 1,
+              "nm": "Polystar Path 1"
+            },
+            {
+              "ty": "st",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 3
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 4
+              },
+              "w": {
+                "a": 0,
+                "k": 2,
+                "ix": 5
+              },
+              "lc": 2,
+              "lj": 2,
+              "nm": "Stroke 1"
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 4
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 5
+              },
+              "r": 1,
+              "nm": "Fill 1"
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  33.286,
+                  59.271
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Polystar 1",
+          "cix": 2,
+          "ix": 3
+        },
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      17.852,
+                      33.304
+                    ],
+                    [
+                      11.379,
+                      29.106
+                    ],
+                    [
+                      11.836,
+                      34.342
+                    ],
+                    [
+                      18.06,
+                      38.351
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1"
+            },
+            {
+              "ty": "st",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 3
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 4
+              },
+              "w": {
+                "a": 0,
+                "k": 2,
+                "ix": 5
+              },
+              "lc": 2,
+              "lj": 2,
+              "nm": "Stroke 1"
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 4
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 5
+              },
+              "r": 1,
+              "nm": "Fill 1"
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  -0.135,
+                  -8.268
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0.058,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Shape 3",
+          "cix": 2,
+          "ix": 6
+        }
+      ],
+      "ip": 18,
+      "op": 30,
+      "st": 0
+    },
+    {
+      "ind": 13,
+      "ty": 2,
+      "nm": "Left 2",
+      "parent": 7,
+      "refId": "image_0",
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.833
+                ],
+                "y": [
+                  0.833
+                ]
+              },
+              "o": {
+                "x": [
+                  0.167
+                ],
+                "y": [
+                  0.167
+                ]
+              },
+              "t": 50,
+              "s": [
+                100
+              ]
+            },
+            {
+              "t": 55,
+              "s": [
+                0
+              ]
+            }
+          ],
+          "ix": 11
+        },
+        "r": {
+          "a": 0,
+          "k": 0,
+          "ix": 10
+        },
+        "p": {
+          "a": 0,
+          "k": [
+            3.937,
+            14.845,
+            0
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            12,
+            8,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 0,
+          "k": [
+            135.158,
+            135.158,
+            100
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "ip": 30,
+      "op": 150,
+      "st": 30
+    },
+    {
+      "ind": 14,
+      "ty": 2,
+      "nm": "Right 2",
+      "parent": 6,
+      "refId": "image_1",
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.833
+                ],
+                "y": [
+                  0.833
+                ]
+              },
+              "o": {
+                "x": [
+                  0.167
+                ],
+                "y": [
+                  0.167
+                ]
+              },
+              "t": 50,
+              "s": [
+                100
+              ]
+            },
+            {
+              "t": 55,
+              "s": [
+                0
+              ]
+            }
+          ],
+          "ix": 11
+        },
+        "r": {
+          "a": 0,
+          "k": 0,
+          "ix": 10
+        },
+        "p": {
+          "a": 0,
+          "k": [
+            24.491,
+            5.289,
+            0
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            10.5,
+            6.5,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 0,
+          "k": [
+            135.158,
+            135.158,
+            100
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "ip": 30,
+      "op": 150,
+      "st": 30
+    },
+    {
+      "ind": 15,
+      "ty": 2,
+      "nm": "Half left",
+      "parent": 7,
+      "refId": "image_2",
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.833
+                ],
+                "y": [
+                  0.833
+                ]
+              },
+              "o": {
+                "x": [
+                  0.167
+                ],
+                "y": [
+                  0.167
+                ]
+              },
+              "t": 50,
+              "s": [
+                100
+              ]
+            },
+            {
+              "t": 58,
+              "s": [
+                0
+              ]
+            }
+          ],
+          "ix": 11
+        },
+        "r": {
+          "a": 0,
+          "k": 2.058,
+          "ix": 10
+        },
+        "p": {
+          "a": 0,
+          "k": [
+            5.852,
+            10.293,
+            0
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            0.5,
+            0.5,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 0,
+          "k": [
+            108.126,
+            108.126,
+            100
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "ip": 30,
+      "op": 120,
+      "st": 0
+    },
+    {
+      "ind": 16,
+      "ty": 2,
+      "nm": "Half right",
+      "parent": 6,
+      "refId": "image_3",
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": [
+                  0.833
+                ],
+                "y": [
+                  0.833
+                ]
+              },
+              "o": {
+                "x": [
+                  0.167
+                ],
+                "y": [
+                  0.167
+                ]
+              },
+              "t": 50,
+              "s": [
+                100
+              ]
+            },
+            {
+              "t": 58,
+              "s": [
+                0
+              ]
+            }
+          ],
+          "ix": 11
+        },
+        "r": {
+          "a": 0,
+          "k": 4.201,
+          "ix": 10
+        },
+        "p": {
+          "a": 0,
+          "k": [
+            17.38,
+            10.914,
+            0
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            13.5,
+            17,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 0,
+          "k": [
+            108.126,
+            108.126,
+            100
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "ip": 30,
+      "op": 120,
+      "st": 0
+    },
+    {
+      "ind": 17,
+      "ty": 2,
+      "nm": "Shadow/heart  40x40 (2).ai",
+      "cl": "ai",
+      "parent": 5,
+      "refId": "image_4",
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 0,
+          "k": 100,
+          "ix": 11
+        },
+        "r": {
+          "a": 0,
+          "k": 0,
+          "ix": 10
+        },
+        "p": {
+          "a": 0,
+          "k": [
+            17.875,
+            16.89,
+            0
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            18,
+            17,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 0,
+          "k": [
+            100,
+            100,
+            100
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "ip": 0,
+      "op": 30,
+      "st": 0
+    },
+    {
+      "ind": 18,
+      "ty": 4,
+      "nm": "Shape Layer 9",
+      "td": 1,
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 0,
+          "k": 100,
+          "ix": 11
+        },
+        "r": {
+          "a": 0,
+          "k": 0,
+          "ix": 10
+        },
+        "p": {
+          "a": 0,
+          "k": [
+            20,
+            20,
+            0
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            0,
+            0,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 0,
+          "k": [
+            100,
+            100,
+            100
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "shapes": [
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ty": "rc",
+              "d": 1,
+              "s": {
+                "a": 0,
+                "k": [
+                  35.323,
+                  35.793
+                ],
+                "ix": 2
+              },
+              "p": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "nm": "Rectangle Path 1"
+            },
+            {
+              "ty": "st",
+              "c": {
+                "a": 0,
+                "k": [
+                  0.397,
+                  0.215,
+                  0.034,
+                  1
+                ],
+                "ix": 3
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 4
+              },
+              "w": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "lc": 1,
+              "lj": 1,
+              "ml": 4,
+              "nm": "Stroke 1"
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 4
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 5
+              },
+              "r": 1,
+              "nm": "Fill 1"
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  -0.338,
+                  -0.354
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Rectangle 1",
+          "cix": 2,
+          "ix": 1
+        }
+      ],
+      "ip": 0,
+      "op": 121,
+      "st": 0
+    },
+    {
+      "ind": 19,
+      "ty": 4,
+      "nm": "Stroke Outlines 2",
+      "tt": 1,
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 0,
+          "k": 100,
+          "ix": 11
+        },
+        "r": {
+          "a": 0,
+          "k": -127,
+          "ix": 10
+        },
+        "p": {
+          "a": 1,
+          "k": [
+            {
+              "i": {
+                "x": 0.833,
+                "y": 0.833
+              },
+              "o": {
+                "x": 0.167,
+                "y": 0.167
+              },
+              "t": 5,
+              "s": [
+                -27.492,
+                58.25,
+                0
+              ],
+              "to": [
+                0,
+                0,
+                0
+              ],
+              "ti": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "t": 18,
+              "s": [
+                8.403,
+                30.406,
+                0
+              ]
+            }
+          ],
+          "ix": 2
+        },
+        "a": {
+          "a": 0,
+          "k": [
+            17.883,
+            16.886,
+            0
+          ],
+          "ix": 1
+        },
+        "s": {
+          "a": 0,
+          "k": [
+            40,
+            40,
+            100
+          ],
+          "ix": 6
+        }
+      },
+      "ao": 0,
+      "shapes": [
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      17.852,
+                      33.304
+                    ],
+                    [
+                      23.967,
+                      27.396
+                    ],
+                    [
+                      24.424,
+                      32.631
+                    ],
+                    [
+                      18.06,
+                      38.351
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1"
+            },
+            {
+              "ty": "st",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 3
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 4
+              },
+              "w": {
+                "a": 0,
+                "k": 2,
+                "ix": 5
+              },
+              "lc": 1,
+              "lj": 1,
+              "ml": 4,
+              "nm": "Stroke 1"
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 4
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 5
+              },
+              "r": 1,
+              "nm": "Fill 1"
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  -0.135,
+                  -8.268
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Shape 2",
+          "cix": 2,
+          "ix": 1
+        },
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      10.729,
+                      27.883
+                    ],
+                    [
+                      12.06,
+                      91.478
+                    ]
+                  ],
+                  "c": false
+                },
+                "ix": 2
+              },
+              "nm": "Path 1"
+            },
+            {
+              "ty": "st",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 3
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 4
+              },
+              "w": {
+                "a": 0,
+                "k": 2,
+                "ix": 5
+              },
+              "lc": 1,
+              "lj": 1,
+              "ml": 4,
+              "nm": "Stroke 1"
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 4
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 5
+              },
+              "r": 1,
+              "nm": "Fill 1"
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  7,
+                  0
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Shape 1",
+          "cix": 2,
+          "ix": 2
+        },
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ty": "sr",
+              "sy": 1,
+              "d": 1,
+              "pt": {
+                "a": 0,
+                "k": 3,
+                "ix": 3
+              },
+              "p": {
+                "a": 0,
+                "k": [
+                  -14,
+                  34
+                ],
+                "ix": 4
+              },
+              "r": {
+                "a": 0,
+                "k": 300.081,
+                "ix": 5
+              },
+              "ir": {
+                "a": 0,
+                "k": 2.548,
+                "ix": 6
+              },
+              "is": {
+                "a": 0,
+                "k": 0,
+                "ix": 8
+              },
+              "or": {
+                "a": 0,
+                "k": 5.097,
+                "ix": 7
+              },
+              "os": {
+                "a": 0,
+                "k": 0,
+                "ix": 9
+              },
+              "ix": 1,
+              "nm": "Polystar Path 1"
+            },
+            {
+              "ty": "st",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 3
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 4
+              },
+              "w": {
+                "a": 0,
+                "k": 2,
+                "ix": 5
+              },
+              "lc": 2,
+              "lj": 1,
+              "ml": 4,
+              "nm": "Stroke 1"
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 4
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 5
+              },
+              "r": 1,
+              "nm": "Fill 1"
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  33.286,
+                  59.271
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Polystar 1",
+          "cix": 2,
+          "ix": 3
+        },
+        {
+          "ty": "gr",
+          "it": [
+            {
+              "ind": 0,
+              "ty": "sh",
+              "ix": 1,
+              "ks": {
+                "a": 0,
+                "k": {
+                  "i": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "o": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0,
+                      0
+                    ]
+                  ],
+                  "v": [
+                    [
+                      17.852,
+                      33.304
+                    ],
+                    [
+                      11.379,
+                      29.106
+                    ],
+                    [
+                      11.836,
+                      34.342
+                    ],
+                    [
+                      18.06,
+                      38.351
+                    ]
+                  ],
+                  "c": true
+                },
+                "ix": 2
+              },
+              "nm": "Path 1"
+            },
+            {
+              "ty": "st",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 3
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 4
+              },
+              "w": {
+                "a": 0,
+                "k": 2,
+                "ix": 5
+              },
+              "lc": 1,
+              "lj": 1,
+              "ml": 4,
+              "nm": "Stroke 1"
+            },
+            {
+              "ty": "fl",
+              "c": {
+                "a": 0,
+                "k": [
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "ix": 4
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 5
+              },
+              "r": 1,
+              "nm": "Fill 1"
+            },
+            {
+              "ty": "tr",
+              "p": {
+                "a": 0,
+                "k": [
+                  -0.135,
+                  -8.268
+                ],
+                "ix": 2
+              },
+              "a": {
+                "a": 0,
+                "k": [
+                  0,
+                  0
+                ],
+                "ix": 1
+              },
+              "s": {
+                "a": 0,
+                "k": [
+                  100,
+                  100
+                ],
+                "ix": 3
+              },
+              "r": {
+                "a": 0,
+                "k": 0.058,
+                "ix": 6
+              },
+              "o": {
+                "a": 0,
+                "k": 100,
+                "ix": 7
+              },
+              "sk": {
+                "a": 0,
+                "k": 0,
+                "ix": 4
+              },
+              "sa": {
+                "a": 0,
+                "k": 0,
+                "ix": 5
+              },
+              "nm": "Transform"
+            }
+          ],
+          "nm": "Shape 3",
+          "cix": 2,
+          "ix": 6
+        }
+      ],
+      "ip": 0,
+      "op": 18,
+      "st": 0
+    }
+  ],
+  "markers": [
+    {
+      "tm": 0,
+      "cm": "startAdd",
+      "dr": 0
+    },
+    {
+      "tm": 29,
+      "cm": "added",
+      "dr": 0
+    },
+    {
+      "tm": 90,
+      "cm": "endRemove",
+      "dr": 0
+    }
+  ]
+}

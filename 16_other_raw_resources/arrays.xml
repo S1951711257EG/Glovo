@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="assume_strong_biometrics_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </string-array>
+    <array name="crypto_fingerprint_fallback_prefixes" />
+    <string-array name="crypto_fingerprint_fallback_vendors">
+        <item>samsung</item>
+    </string-array>
+    <string-array name="delay_showing_prompt_models">
+        <item>Pixel 4</item>
+        <item>Pixel 4 XL</item>
+    </string-array>
+    <string-array name="hide_fingerprint_instantly_prefixes">
+        <item>SM-A50</item>
+        <item>SM-G973</item>
+        <item>SM-G975</item>
+        <item>SM-G977</item>
+        <item>SM-G770</item>
+        <item>SM-N970</item>
+        <item>SM-N971</item>
+        <item>SM-N975</item>
+        <item>SM-N976</item>
+        <item>SM-N770</item>
+        <item>SC-03L</item>
+        <item>SC-04L</item>
+        <item>SC-05L</item>
+        <item>SC-01M</item>
+        <item>SCV41</item>
+        <item>SCV42</item>
+        <item>SCV45</item>
+    </string-array>
+    <string-array name="ibg_bug_annotation_colors_names_content_description">
+        <item>Red color</item>
+        <item>Green color</item>
+        <item>Purple color</item>
+        <item>Blue color</item>
+        <item>Orange color</item>
+        <item>Yellow color</item>
+        <item>Grey color</item>
+    </string-array>
+    <array name="keyguard_biometric_and_credential_exclude_vendors" />
+    <string-array name="prime_reason_codes_negative">
+        <item>Don’t like Glovo</item>
+        <item>High price</item>
+        <item>Not all stores are on Prime</item>
+        <item>High min. spend</item>
+        <item>Not enough stores</item>
+        <item>Number of benefits</item>
+        <item>Didn’t know I was subscribed</item>
+    </string-array>
+    <string-array name="prime_reason_codes_positive">
+        <item>Can’t use anymore</item>
+        <item>Don’t order enough</item>
+        <item>Leaving temporarily</item>
+    </string-array>
+    <string-array name="prime_reasons_negative">
+        <item>@string/prime_survey_reason_negative_bad_glovo</item>
+        <item>@string/prime_survey_reason_negative_high_price</item>
+        <item>@string/prime_survey_reason_negative_not_all_stores_prime</item>
+        <item>@string/prime_survey_reason_negative_high_min_spend</item>
+        <item>@string/prime_survey_reason_negative_not_enough_stores</item>
+        <item>@string/prime_survey_reason_negative_no_of_benefits</item>
+        <item>@string/prime_survey_reason_negative_didnt_know</item>
+    </string-array>
+    <string-array name="prime_reasons_positive">
+        <item>@string/prime_survey_reason_positive_cant_use</item>
+        <item>@string/prime_survey_reason_positive_dont_order_enough</item>
+        <item>@string/prime_survey_reason_positive_temporary</item>
+    </string-array>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:autoLink="all" android:linksClickable="true" android:id="@id/faq_answer_text" style="@style/FAQAnswer" />
+    <View android:id="@id/faq_answer_bottom_divider" android:background="@color/primaryBorder" android:layout_width="fill_parent" android:layout_height="0.5dip" android:layout_marginTop="8.0dip" />
+</LinearLayout>

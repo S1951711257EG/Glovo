@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="64.0dip" android:paddingStart="@dimen/profile_menu_item_padding" android:paddingEnd="@dimen/profile_menu_item_padding"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/item_icon" android:layout_width="24.0dip" android:layout_height="24.0dip" />
+    <com.google.android.material.textfield.TextInputLayout android:id="@id/text_input_layout" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/margin_material">
+        <com.google.android.material.textfield.TextInputEditText android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="@dimen/edit_text_height" android:lines="1" android:inputType="text" android:imeOptions="actionDone" style="@style/FontHeadline" />
+    </com.google.android.material.textfield.TextInputLayout>
+</LinearLayout>

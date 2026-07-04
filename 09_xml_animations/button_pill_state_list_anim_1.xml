@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="true" android:state_pressed="true">
+        <set>
+            <objectAnimator android:interpolator="@android:anim/linear_interpolator" android:valueFrom="3.0dip" android:valueTo="0.0dip" android:valueType="floatType" android:propertyName="elevation" />
+            <objectAnimator android:interpolator="@android:anim/linear_interpolator" android:valueFrom="0.0dip" android:valueTo="0.0dip" android:valueType="intType" android:propertyName="strokeWidth" />
+        </set>
+    </item>
+    <item android:state_enabled="true" android:state_hovered="true">
+        <set>
+            <objectAnimator android:interpolator="@android:anim/linear_interpolator" android:valueFrom="3.0dip" android:valueTo="0.0dip" android:valueType="floatType" android:propertyName="elevation" />
+            <objectAnimator android:interpolator="@android:anim/linear_interpolator" android:valueFrom="0.0dip" android:valueTo="0.0dip" android:valueType="intType" android:propertyName="strokeWidth" />
+        </set>
+    </item>
+    <item android:state_focused="true" android:state_enabled="true">
+        <set>
+            <objectAnimator android:interpolator="@android:anim/linear_interpolator" android:valueFrom="3.0dip" android:valueTo="0.0dip" android:valueType="floatType" android:propertyName="elevation" />
+            <objectAnimator android:interpolator="@android:anim/linear_interpolator" android:valueFrom="0.0dip" android:valueTo="0.0dip" android:valueType="intType" android:propertyName="strokeWidth" />
+        </set>
+    </item>
+    <item android:state_enabled="true">
+        <set>
+            <objectAnimator android:interpolator="@android:anim/linear_interpolator" android:valueFrom="0.0dip" android:valueTo="3.0dip" android:valueType="floatType" android:propertyName="elevation" />
+            <objectAnimator android:interpolator="@android:anim/linear_interpolator" android:valueFrom="0.0dip" android:valueTo="0.0dip" android:valueType="intType" android:propertyName="strokeWidth" />
+        </set>
+    </item>
+    <item android:state_enabled="false">
+        <set>
+            <objectAnimator android:interpolator="@android:anim/linear_interpolator" android:valueFrom="3.0dip" android:valueTo="0.0dip" android:valueType="floatType" android:propertyName="elevation" />
+            <objectAnimator android:interpolator="@android:anim/linear_interpolator" android:valueFrom="0.0dip" android:valueTo="0.0dip" android:valueType="intType" android:propertyName="strokeWidth" />
+        </set>
+    </item>
+</selector>

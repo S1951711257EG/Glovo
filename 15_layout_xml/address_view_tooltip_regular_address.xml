@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/tool_tip_image" android:background="@drawable/address_ic_pin_background" android:layout_width="@dimen/spaceXL" android:layout_height="@dimen/spaceXL" android:layout_marginStart="@dimen/spaceS" app:srcCompat="@drawable/address_ic_bike" />
+    <LinearLayout android:gravity="start" android:orientation="vertical" android:id="@id/bodyContainer" android:padding="@dimen/spaceS" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/pin_image" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:ellipsize="end" android:gravity="start" android:id="@id/regular_address_title" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/FontBodyHighlight" />
+        <TextView android:textColor="@color/secondaryText" android:id="@id/manualAddressTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" style="@style/FontDescription" />
+        <TextView android:textColor="@color/accent" android:gravity="center" android:id="@id/regular_address_CTA" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" style="@style/FontLinkMedium" />
+    </LinearLayout>
+</LinearLayout>

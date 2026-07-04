@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/quantity" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="32.0dip" style="@style/GlovoMedium" />
+    <TextView android:id="@id/name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_weight="1.0" android:layout_marginHorizontal="8.0dip" style="@style/FontBody" />
+    <TextView android:id="@id/price" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/FontBody" />
+</LinearLayout>

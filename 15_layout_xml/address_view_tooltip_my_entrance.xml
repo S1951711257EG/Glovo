@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/tool_tip_image" android:background="@drawable/address_ic_pin_background" android:layout_width="@dimen/spaceXL" android:layout_height="@dimen/spaceXL" android:layout_marginStart="@dimen/spaceS" app:srcCompat="@drawable/address_ic_bike" />
+    <LinearLayout android:orientation="vertical" android:id="@id/bodyContainer" android:padding="@dimen/spaceS" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textColor="@color/primaryText" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/address_book_map_my_entrance_title" style="@style/FontBodyHighlight" />
+        <TextView android:textColor="@color/secondaryText" android:id="@id/subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:text="@string/address_book_map_my_entrance_subtitle" style="@style/FontBody" />
+    </LinearLayout>
+</LinearLayout>

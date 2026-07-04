@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/activity_invoice_info_content" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/loading_view" />
+    <com.glovoapp.ui.toolbar.DefaultToolbar android:id="@id/default_toolbar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" app:title="@string/profile_invoice_title" style="@style/DefaultToolbar" />
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/loading_view" android:visibility="gone" android:layout_width="@dimen/loader_size" android:layout_height="@dimen/loader_size" android:adjustViewBounds="true" android:layout_below="@id/default_toolbar" android:layout_centerHorizontal="true" app:lottie_autoPlay="true" app:lottie_fileName="lottie_bloping_dots_loader_gray.json" app:lottie_loop="true" />
+</RelativeLayout>

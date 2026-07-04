@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:padding="@dimen/default_text_padding" android:layout_width="@dimen/info_window_width" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:gravity="center" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/FontHeadline" />
+    <TextView android:gravity="center" android:id="@id/info" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/FontBody" />
+</LinearLayout>
